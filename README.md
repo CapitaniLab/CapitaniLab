@@ -1,7 +1,6 @@
-
 <div align="center">
 
-<img src="https://s44-assist-portfolio.studio44design-br.workers.dev/capitani-lab-logo.jpg" alt="Capitani Lab — Intelligent Solutions" width="220">
+<img src="https://avatars.githubusercontent.com/u/356242370?s=440" alt="Capitani Lab — Intelligent Solutions" width="220">
 
 <h1>Capitani Lab</h1>
 
@@ -11,7 +10,7 @@
 
 ---
 
-O **Capitani Lab**, anteriormente Studio44 Design, é um estúdio criativo que une
+A **Capitani Lab** é um estúdio criativo que une
 design, tecnologia e inovação para desenvolver soluções
 digitais personalizadas para empresas e empreendedores.
 
@@ -33,31 +32,3 @@ digitais personalizadas para empresas e empreendedores.
 ![Node.js](https://img.shields.io/badge/Node.js-20232A?style=for-the-badge&logo=nodedotjs)
 ![JavaScript](https://img.shields.io/badge/JavaScript-20232A?style=for-the-badge&logo=javascript)
 ![Git](https://img.shields.io/badge/Git-20232A?style=for-the-badge&logo=git)
-
-## 💼 Projetos
-
-### ☀️ MR Consultor Solar
-
-Aplicação de consultoria solar desenvolvida para
-a MR Engenharia e Soluções.
-
-**Funcionalidades:**
-- Consultoria com inteligência artificial
-- Calculadora de economia solar
-- Guia técnico
-- Interface personalizada
-- Área de testes com autenticação
-
-> Projeto em desenvolvimento. Código mantido em
-> repositório privado.
-
----
-
-<div align="center">
-
-### Capitani Lab — Intelligent Solutions
-
-**Criatividade que conecta. Tecnologia que transforma.**
-
-</div>
-  
